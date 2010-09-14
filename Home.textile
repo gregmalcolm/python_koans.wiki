@@ -2,7 +2,7 @@ h1. Python Koans
 
 Python Koans is a port of Edgecase's "Ruby Koans":http://github.com/edgecase/ruby_koans.
 
-!Screenshot!:http://i442.photobucket.com/albums/qq150/gregmalcolm/PythonKoansScreenshot.png
+!http://i442.photobucket.com/albums/qq150/gregmalcolm/PythonKoansScreenshot.png!
 
 Python Koans is an interactive tutorial for learning Python by making tests pass. 
 
@@ -65,7 +65,7 @@ python3 contemplate_koans.py
 
 In my case I'm using Python 3 with windows, so I fire up my command shell (cmd.exe) and run this:
 
-!GettingStarted!:http://i442.photobucket.com/albums/qq150/gregmalcolm/GettingStarted.png
+!http://i442.photobucket.com/albums/qq150/gregmalcolm/GettingStarted.png!
 
 Apparently a test failed:
 
@@ -88,7 +88,7 @@ Sooner or later you will likely encounter tests where you are not sure what the 
 
 This is where the Python Command Line can come in handy. in this case I can fire up the command line, recreate the scenario and run queries:
 
-!Debugging!:http://i442.photobucket.com/albums/qq150/gregmalcolm/DebuggingPython.png
+!http://i442.photobucket.com/albums/qq150/gregmalcolm/DebuggingPython.png!
 
 
 h2. Getting the Most From the Koans
