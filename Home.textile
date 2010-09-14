@@ -109,7 +109,7 @@ h2. Finding More Koan Projects
 
 Right now there are a lot of spinoff Koan projects out there for a great number of languages and frameworks. Many of them do not have that much content, but contributing to them is a great way to learn. At the moment most of them can be found by searching for 'koans' on github.
 
-A couple of promising projects include DotNetKoans and TestMongoKoans.
+A couple of promising projects include "DotNetKoans":http://github.com/CoryFoy/DotNetKoans and "TestMongoKoans.":http://github.com/ghendry/TestMongoKoans/
 
 
 h2. Acknowledgments
