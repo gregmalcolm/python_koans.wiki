@@ -31,7 +31,7 @@ Python Koans is available through Murcurial on bitbucket:
 
 It is also mirrored on github for Git users :
 
-"http://github.com/gregmalcolm/python_koans":http://github.com/gregmalcolm/python_koans
+"http://wiki.github.com/gregmalcolm/python_koans":http://wiki.github.com/gregmalcolm/python_koans
 
 Either site will allow you to download the source as a zip/gz/bz2.
 
