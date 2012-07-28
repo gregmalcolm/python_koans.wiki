@@ -6,4 +6,4 @@ Python Koans is a port of Edgecase's "Ruby Koans":http://github.com/edgecase/rub
 
 For more information:
 
-http://github.com/gregmalcolm/pythn_koans
+http://github.com/gregmalcolm/python_koans
