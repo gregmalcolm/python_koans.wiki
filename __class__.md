@@ -8,7 +8,7 @@ To the Python Console (IDLE) robin!
 And run this:
   "batman".__class__
 
-<INSERT LATER>
+(http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-02at75509AM.png)
 
 Notice it returns this:
   <type 'str'>
@@ -21,10 +21,9 @@ So "batman" == <type 'str'> then right?
 
 Not exactly...
 
-<INSERT LATER>
+(http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-02at80309AM.png)
 
 "batman".__class__ is DISPLAYED as <type 'str'>, but the value is actually the class name. Which is just str. NO QUOTES!
 
-<INSERT LATER>
-
- 
+(http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-02at80411AM.png)
+To make things simple the koans frequently will chain the method __name__ to the end of the __class__ to turn the value into a string. More info [here](https://github.com/gregmalcolm/python_koans/wiki/__name__/_edit).
