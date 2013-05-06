@@ -33,7 +33,9 @@ Not exactly...
 
 # Class Types With Namespaces
 
-Some classes are more confusing to inspect using __class__. For example when inspecting Exception classes. To demonstrate we need to capture an exception object from the python console:
+Some classes are more confusing to inspect using __class__. For example:- Exception classes. 
+
+To demonstrate we need to capture an exception object from the python console:
 
 ![catching an exception](http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-06at115900AM.png)
 
