@@ -55,4 +55,4 @@ The thing is, when used in comparison `__class__` isn't interested in which modu
 
 **Note:** That result is surrounded by quotes. so `__class__` is not actually equal to `__class__.__name__`.
 
-So when asked for a `__class__` value by Python Koans, always give the straight class name, starting with a capital letter. Got it?
+So when asked for a `__class__` value by Python Koans, always give the straight class name or type. No periods period. Got it?
