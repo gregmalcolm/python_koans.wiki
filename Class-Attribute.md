@@ -1,3 +1,5 @@
+# Inspecting the Class Type
+
 Some koans may ask you for the `__class__` attribute of an object:
 
 ![AssertionError: '-=> FILL ME IN! <=-' != <type 'str'>](http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-02at73527AM.png)
@@ -28,3 +30,9 @@ Not exactly...
 `"batman".__class__` is DISPLAYED as `<type 'str'>`, but the value is actually the class name. Which is just str. NO QUOTES!
 
 !["batman" == str](http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-02at80411AM.png)
+
+# Class Types With Namespaces
+
+Some classes are more confusing to inspect using __class__. For example when inspecting Exception classes. To demonstrate we need to capture an exception object from the python console:
+
+![catching an exception](http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-06at115900AM.png)
