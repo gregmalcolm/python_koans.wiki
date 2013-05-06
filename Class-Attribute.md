@@ -49,6 +49,6 @@ Uh, not exactly:
 
 We don't actually access exceptions through the module name. We refer to the class directly. So you get a more accurate view of what the `__class__` value really by querying the name using `__name__`:
 
-![ex2.__class__ == NameError](http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-06at120202PM.png.html)
+![ex2.__class__ == NameError](http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-06at120202PM.png)
 
 So when asked for a __class__ value by Python Koans, always give the straight class name, starting with a capital letter. Got it?
