@@ -36,3 +36,19 @@ Not exactly...
 Some classes are more confusing to inspect using __class__. For example when inspecting Exception classes. To demonstrate we need to capture an exception object from the python console:
 
 ![catching an exception](http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-06at115900AM.png)
+
+We now have the exception object stashed away in the ex2 variable. so which part of that is the class type name? We can inspect it with the `__class__` attribute:
+
+![ex2.__class__](http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-06at115946AM.png)
+
+So... that would mean that the `ex2.__class__` is equal to exceptions.NameError, right?
+
+Uh, not exactly:
+
+![ex2.__class__ != exceptions.NameError](http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-06at120116PM.png)
+
+We don't actually access exceptions through the module name. We refer to the class directly. So you get a more accurate view of what the `__class__` value really by querying the name using `__name__`:
+
+![ex2.__class__ == NameError](http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-06at120202PM.png.html)
+
+So when asked for a __class__ value by Python Koans, always give the straight class name, starting with a capital letter. Got it?
