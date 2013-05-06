@@ -33,7 +33,7 @@ Not exactly...
 
 # Class Types With Namespaces
 
-Some classes are more confusing to inspect using __class__. For example:- Exception classes. 
+Some classes are more confusing to inspect using `__class__`. For example:- Exception classes. 
 
 To demonstrate we need to capture an exception object from the python console:
 
@@ -53,4 +53,4 @@ We don't actually access exceptions through the module name. We refer to the cla
 
 ![ex2.__class__ == NameError](http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-06at120202PM.png)
 
-So when asked for a __class__ value by Python Koans, always give the straight class name, starting with a capital letter. Got it?
+So when asked for a `__class__` value by Python Koans, always give the straight class name, starting with a capital letter. Got it?
