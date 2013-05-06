@@ -53,6 +53,6 @@ The thing is, when used in comparison `__class__` isn't interested in which modu
 
 ![ex2.__class__ == NameError](http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-06at120202PM.png)
 
-*Note:* That result is surrounded by quotes. so `__class__` is not equal to `__class__.__name__`.
+**Note:** That result is surrounded by quotes. so `__class__` is not equal to `__class__.__name__`.
 
 So when asked for a `__class__` value by Python Koans, always give the straight class name, starting with a capital letter. Got it?
