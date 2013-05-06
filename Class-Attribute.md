@@ -27,7 +27,7 @@ Not exactly...
 !["batman" == <type 'str'>]
 (http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-02at80309AM.png)
 
-`"batman".__class__` is DISPLAYED as `<type 'str'>`, but the value is actually the class name. Which is just str. NO QUOTES!
+`"batman".__class__` is DISPLAYED as `<type 'str'>`, but the value is actually the class name. Which is just **str**. NO QUOTES!
 
 !["batman" == str](http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-02at80411AM.png)
 
