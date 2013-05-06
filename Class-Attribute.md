@@ -28,5 +28,3 @@ Not exactly...
 `"batman".__class__` is DISPLAYED as `<type 'str'>`, but the value is actually the class name. Which is just str. NO QUOTES!
 
 !["batman" == str](http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-02at80411AM.png)
-
-To make things simple the koans frequently will chain the method `__name__` to the end of the `__class__` to turn the value into a string. More info [here](https://github.com/gregmalcolm/python_koans/wiki/__name__/_edit).
