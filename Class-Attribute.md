@@ -33,6 +33,8 @@ Not exactly...
 
 # Class Types With Namespaces
 
+**Note:** These examples show Python 2 output. Python 3 output will look a little different.
+
 Some classes are more confusing to inspect using `__class__`. For example:- Exception classes. 
 
 To demonstrate we need to capture an exception object from the python console:
