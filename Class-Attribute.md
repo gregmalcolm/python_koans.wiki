@@ -20,7 +20,7 @@ Which is the same thing we're seeing from the koans runner:
 
   `AssertionError: '-=> FILL ME IN! <=-' != <type 'str'>`
 
-So `"batman" == <type 'str'>` then right?
+So `"batman".__class__ == <type 'str'>` then right?
 
 Not exactly...
 
