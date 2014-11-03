@@ -41,7 +41,7 @@ To demonstrate we need to capture an exception object from the python console:
 
 ![catching an exception](http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-06at115900AM.png)
 
-We now have the exception object stashed away in the ex2 variable. so which part of that is the class type name? We can inspect it with the `__class__` attribute:
+We now have the exception object stashed away in the ex2 variable. So which part of that is the class type name? We can inspect it with the `__class__` attribute:
 
 ![ex2.__class__](http://i442.photobucket.com/albums/qq150/gregmalcolm/ScreenShot2013-05-06at115946AM.png)
 
