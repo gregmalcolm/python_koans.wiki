@@ -10,8 +10,7 @@ To the Python Console (IDLE) robin!
 And run this:
   `"batman".__class__`
 
-!["batman".__class__]
-(https://i.imgur.com/4wQ7H4l.png)
+!["batman".__class__](https://i.imgur.com/4wQ7H4l.png)
 
 Notice it returns this:
   `<type 'str'>`
@@ -24,8 +23,7 @@ So `"batman".__class__ == <type 'str'>` then right?
 
 Not exactly...
 
-!["batman" == <type 'str'>]
-(https://i.imgur.com/4wQ7H4l.png)
+!["batman" == <type 'str'>](https://i.imgur.com/4wQ7H4l.png)
 
 `"batman".__class__` is DISPLAYED as `<type 'str'>`, but the value is actually the class name. Which is just **str**. NO QUOTES!
 
